@@ -6,6 +6,24 @@ const H = { fontFamily: 'var(--font-heading)' }
 const usd = (n) => `US$${n}`
 
 function VerifyLine({ coa, lab }) {
+  if (coa.verifyKeys && lab.verify) {
+    return (
+      <>
+        Each report has its own key; check them at{' '}
+        <a href={lab.verify} target="_blank" rel="noopener noreferrer" className="text-[#2FBCAB] hover:text-white transition-colors">
+          janoshik.com/verify
+        </a>
+        :{' '}
+        {coa.verifyKeys.map((k, i) => (
+          <span key={k.key}>
+            {i > 0 && '; '}
+            {k.label} <span className="tabular-nums text-white/80">{k.key}</span>
+          </span>
+        ))}
+        .
+      </>
+    )
+  }
   if (coa.verifyKey && lab.verify) {
     return (
       <>
@@ -63,7 +81,7 @@ export default function CoaSection({ product, coa }) {
         </p>
 
         <div className="grid md:grid-cols-[minmax(0,300px)_1fr] gap-8 items-start">
-          <div className={`grid gap-3 w-full max-w-sm md:max-w-none ${coa.images.length > 1 ? 'grid-cols-2 md:grid-cols-1' : ''}`}>
+          <div className={`grid gap-3 w-full max-w-sm md:max-w-none ${coa.images.length > 2 ? 'grid-cols-2' : coa.images.length > 1 ? 'grid-cols-2 md:grid-cols-1' : ''}`}>
             {coa.images.map((img) => (
               <figure key={img.name}>
                 <a
