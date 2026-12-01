@@ -135,7 +135,17 @@ const PM = {
   23099431: { authors: "Cabrales A, Gil J, et al.", title: "Pharmacokinetic study of Growth Hormone-Releasing Peptide 6 (GHRP-6) in nine male healthy volunteers", journal: "European Journal of Pharmaceutical Sciences", year: 2013, url: pubmed(23099431) },
   10496658: { authors: "Gobburu JV, Agersø H, et al.", title: "Pharmacokinetic-pharmacodynamic modeling of ipamorelin, a growth hormone releasing peptide, in human volunteers", journal: "Pharmaceutical Research", year: 1999, url: pubmed(10496658) },
   15134286: { authors: "Wilding J.", title: "AOD-9604 Metabolic", journal: "Current Opinion in Investigational Drugs", year: 2004, url: pubmed(15134286) },
+  // Added 2026-12-01 from PubMed esummary, for SS-31 and semaglutide.
+  24117165: { authors: "Szeto HH.", title: "First-in-class cardiolipin-protective compound as a therapeutic agent to restore mitochondrial bioenergetics", journal: "British Journal of Pharmacology", year: 2014, url: pubmed(24117165) },
+  37268435: { authors: "Karaa A, Bertini E, et al.", title: "Efficacy and Safety of Elamipretide in Individuals With Primary Mitochondrial Myopathy: The MMPOWER-3 Randomized Clinical Trial", journal: "Neurology", year: 2023, url: pubmed(37268435) },
+  38602181: { authors: "Thompson WR, Manuel R, et al.", title: "Long-term efficacy and safety of elamipretide in patients with Barth syndrome: 168-week open-label extension results of TAZPOWER", journal: "Genetics in Medicine", year: 2024, url: pubmed(38602181) },
+  41335372: { authors: "Shirley M.", title: "Elamipretide: First Approval", journal: "Drugs", year: 2026, url: pubmed(41335372) },
+  33567185: { authors: "Wilding JPH, Batterham RL, et al.", title: "Once-Weekly Semaglutide in Adults with Overweight or Obesity", journal: "New England Journal of Medicine", year: 2021, url: pubmed(33567185) },
+  33755728: { authors: "Rubino D, Abrahamsson N, et al.", title: "Effect of Continued Weekly Subcutaneous Semaglutide vs Placebo on Weight Loss Maintenance in Adults With Overweight or Obesity: The STEP 4 Randomized Clinical Trial", journal: "JAMA", year: 2021, url: pubmed(33755728) },
+  36216945: { authors: "Garvey WT, Batterham RL, et al.", title: "Two-year effects of semaglutide in adults with overweight or obesity: the STEP 5 trial", journal: "Nature Medicine", year: 2022, url: pubmed(36216945) },
+  29617641: { authors: "Drucker DJ.", title: "Mechanisms of Action and Therapeutic Application of Glucagon-like Peptide-1", journal: "Cell Metabolism", year: 2018, url: pubmed(29617641) },
 }
+const WEGOVY_LABEL = { authors: 'US Food and Drug Administration.', title: 'WEGOVY (semaglutide) prescribing information', journal: 'FDA label', year: 2021, url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/215256s000lbl.pdf' }
 const pm = (...ids) => ids.map((id) => PM[id])
 
 const WADA_LIST = { authors: 'World Anti-Doping Agency.', title: 'The Prohibited List', journal: 'WADA', year: 2026, url: 'https://www.wada-ama.org/en/prohibited-list' }
@@ -298,6 +308,29 @@ export const PRODUCT_SPECS = {
       { label: 'CAS number', value: '70-18-8' },
     ],
     sources: pm(22995213, 24791752, 1907548, 40057759),
+  },
+  // SS-31
+  16: {
+    level: 'approved',
+    levelNote: 'Accelerated FDA approval in 2025 for one ultra-rare disease, Barth syndrome. A phase 3 trial in mitochondrial myopathy found no benefit.',
+    glance: {
+      aka: 'Elamipretide; Bendavia; MTP-131; brand name Forzinity',
+      class: 'Mitochondria-targeted tetrapeptide that binds cardiolipin',
+      fda: 'Accelerated approval (2025) for muscle strength in Barth syndrome only',
+      wada: 'Not named',
+    },
+    notShown: [
+      NOT_THE_MEDICINE,
+      'Benefit in primary mitochondrial myopathy. MMPOWER-3 (218 people) met neither primary endpoint.',
+      'Effects in healthy people. The approval and the trials are in rare genetic diseases.',
+    ],
+    rows: [
+      { label: 'Sequence', value: 'D-Arg-Dmt-Lys-Phe-NH2 (Dmt is 2′,6′-dimethyltyrosine)' },
+      { label: 'Formula', value: 'C32H49N9O5', href: pubchem(11764719) },
+      { label: 'Molecular weight', value: '639.8 g/mol' },
+      { label: 'CAS number', value: '736992-21-5' },
+    ],
+    sources: pm(24117165, 41335372, 38602181, 37268435),
   },
   // MOTS-C
   33: {
@@ -630,6 +663,29 @@ export const PRODUCT_SPECS = {
       { label: 'Structure', value: 'Vasoactive intestinal peptide: a 28-amino-acid neuropeptide of the secretin-glucagon family' },
     ],
     sources: pm(22139413, 23094830, 37348524),
+  },
+  // Semaglutide
+  48: {
+    level: 'approved',
+    levelNote: 'FDA-approved as Ozempic (type 2 diabetes, 2017) and Wegovy (weight management, 2021).',
+    glance: {
+      aka: 'Brand names Ozempic, Wegovy and Rybelsus (tablet)',
+      class: 'GLP-1 receptor agonist',
+      fda: 'Approved for type 2 diabetes (2017) and weight management (2021)',
+      wada: 'Not prohibited',
+    },
+    notShown: [
+      NOT_THE_MEDICINE,
+      'That weight lost stays off after stopping. In STEP 4, people switched to placebo regained weight.',
+    ],
+    rows: [
+      { label: 'Structure', value: 'GLP-1(7-37) analogue, 31 amino acids, with a C18 fatty diacid side chain' },
+      { label: 'Formula', value: 'C187H291N45O59', href: pubchem(56843331) },
+      { label: 'Molecular weight', value: '4114 g/mol' },
+      { label: 'CAS number', value: '910463-68-2' },
+      { label: 'Half-life', value: 'About 1 week (FDA Wegovy label)' },
+    ],
+    sources: [...pm(33567185, 33755728, 36216945, 29617641), WEGOVY_LABEL],
   },
   // Tirzepatide
   47: {

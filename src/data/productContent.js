@@ -435,6 +435,51 @@ export const PRODUCT_CONTENT = {
 
   // ── Hormonal & Sexual Health ─────────────────────────────────────────
 
+  16: {
+    lede: 'A four-amino-acid peptide that goes straight to the mitochondria, the part of the cell that makes its energy.',
+    about: [
+      'SS-31 is a small synthetic peptide that crosses into cells and concentrates in the inner membrane of the mitochondria. There it binds cardiolipin, a lipid that holds the energy-producing machinery together. The idea behind it is to protect that machinery from oxidative damage, so the cell keeps producing energy efficiently.',
+      'Under the name elamipretide it became, in 2025, the first treatment approved in the US for Barth syndrome, an ultra-rare inherited disease of the mitochondria. That approval is narrow: a large trial in a broader group of mitochondrial muscle diseases found no benefit. This vial is research-grade SS-31, not the registered medicine.',
+    ],
+    researchedFor: [
+      {
+        title: 'Mitochondrial energy',
+        body: 'The core research interest: keeping the inner mitochondrial membrane intact so the cell\'s energy production runs efficiently under stress.',
+      },
+      {
+        title: 'Oxidative stress',
+        body: 'SS-31 is studied as an antioxidant that works where most of the cell\'s oxidative stress is generated, inside the mitochondria themselves.',
+      },
+      {
+        title: 'Rare mitochondrial disease',
+        body: 'Its human trials are in inherited mitochondrial diseases, where it was approved for Barth syndrome and failed in primary mitochondrial myopathy.',
+      },
+    ],
+    handling:
+      'The 10mg vial reconstituted with 2 mL of bacteriostatic water gives a concentration of 5mg/mL. ' +
+      STORAGE_SA,
+    faqs: [
+      {
+        q: 'Is SS-31 the same as elamipretide?',
+        a: 'Same molecule, different product. Elamipretide is the name of the registered medicine (Forzinity in the US). This is unbranded SS-31 supplied as lyophilised powder, not that medicine.',
+      },
+      {
+        q: 'What does the human evidence actually show?',
+        a: 'It is approved for one ultra-rare disease, Barth syndrome. In MMPOWER-3, a phase 3 trial of 218 people with mitochondrial myopathy, it did not improve walking distance or fatigue. There are no trials in healthy people.',
+      },
+      {
+        q: 'Is it the same as MOTS-c?',
+        a: 'No. Both are talked about for mitochondria, but MOTS-c is a peptide the mitochondria make themselves, while SS-31 is a synthetic peptide that binds cardiolipin in the mitochondrial membrane.',
+      },
+    ],
+    pairsWith: [33, 68, 87],
+    meta: {
+      title: 'SS-31 South Africa | 10mg Vial, {from} | STRIATA',
+      description:
+        'SS-31 (elamipretide), a mitochondria-targeting peptide researched for oxidative stress and cellular energy. 10mg vial in stock at {from}, shipped nationwide.',
+    },
+  },
+
   33: {
     lede: 'A peptide encoded not in the cell nucleus but in the mitochondria — the closest thing in the catalogue to an exercise signal.',
     about: [
@@ -852,14 +897,14 @@ export const PRODUCT_CONTENT = {
       },
       {
         q: 'Why is it the most expensive?',
-        a: 'It is the newest compound in the class and the hardest to source at research grade. The 30mg vial is R1,750 and the 50mg R2,750.',
+        a: 'It is the newest compound in the class and the hardest to source at research grade. The 15mg vial is R1,250, the 30mg R1,750 and the 50mg R2,750.',
       },
     ],
     pairsWith: [47, 49, 87],
     meta: {
       title: 'Retatrutide South Africa | Price from {from} | STRIATA',
       description:
-        'Retatrutide, the triple GLP-1/GIP/glucagon agonist with the largest trial results in its class. 30mg in stock at {from}, shipped across South Africa.',
+        'Retatrutide, the triple GLP-1/GIP/glucagon agonist with the largest trial results in its class. 15mg, 30mg and 50mg vials in stock from {from}, shipped across South Africa.',
     },
   },
 
@@ -904,7 +949,52 @@ export const PRODUCT_CONTENT = {
     meta: {
       title: 'Tirzepatide South Africa | 30mg Vial, {from} | STRIATA',
       description:
-        'Tirzepatide, the dual GIP/GLP-1 receptor agonist studied for weight loss and blood sugar control. 30mg vial in stock at {from}, shipped nationwide.',
+        'Tirzepatide, the dual GIP/GLP-1 receptor agonist studied for weight loss and blood sugar control. 30mg and 60mg vials in stock from {from}, shipped nationwide.',
+    },
+  },
+
+  48: {
+    lede: 'The GLP-1 agonist behind Ozempic and Wegovy, and the compound with the deepest trial record in the class.',
+    about: [
+      'Semaglutide mimics GLP-1, a hormone the gut releases after eating. GLP-1 stimulates insulin in response to food, suppresses glucagon, slows gastric emptying and acts on the brain\'s appetite centres to increase satiety. Semaglutide was developed for type 2 diabetes; the weight loss seen in those trials led to the dedicated STEP obesity programme.',
+      'Ozempic and Wegovy are the registered brands of semaglutide in South Africa, both on prescription. This vial is unbranded semaglutide, not a registered medicine. The Learn article on semaglutide in South Africa covers what is registered, what it costs on prescription and what to think about first.',
+    ],
+    researchedFor: [
+      {
+        title: 'Weight reduction',
+        body: 'In STEP 1, adults on weekly semaglutide lost an average of 14.9% of body weight over 68 weeks, against 2.4% on placebo.',
+      },
+      {
+        title: 'Blood sugar',
+        body: 'Where semaglutide started: it was developed for type 2 diabetes, and lowering blood glucose and HbA1c is its original approved use.',
+      },
+      {
+        title: 'Appetite and satiety',
+        body: 'GLP-1 acts on the brain\'s appetite and reward centres as well as the gut, which is why reduced hunger is the effect people notice first.',
+      },
+    ],
+    handling:
+      'The 10mg vial reconstituted with 2 mL of bacteriostatic water gives a concentration of 5mg/mL. ' +
+      STORAGE_SA,
+    faqs: [
+      {
+        q: 'Is this the same as Ozempic or Wegovy?',
+        a: 'Ozempic and Wegovy are registered medicines, and semaglutide is the compound in them. This is unbranded semaglutide supplied as lyophilised powder. It is not Ozempic or Wegovy and is not a substitute for a prescribed medicine.',
+      },
+      {
+        q: 'Semaglutide or tirzepatide?',
+        a: 'Semaglutide acts on one receptor, GLP-1; tirzepatide adds a second, GIP, and its trial results were larger. Semaglutide has the longer clinical record. Our Learn article comparing semaglutide, tirzepatide and retatrutide goes through it.',
+      },
+      {
+        q: 'What happens when you stop?',
+        a: 'In the STEP 4 trial, people switched to placebo regained weight. Semaglutide works while it is used rather than as a short course, which is worth knowing before starting.',
+      },
+    ],
+    pairsWith: [47, 49, 87],
+    meta: {
+      title: 'Semaglutide South Africa | 10mg Vial, {from} | STRIATA',
+      description:
+        'Semaglutide, the GLP-1 receptor agonist studied in the STEP trials for weight loss and blood sugar control. 10mg vial in stock at {from}, shipped nationwide.',
     },
   },
 
