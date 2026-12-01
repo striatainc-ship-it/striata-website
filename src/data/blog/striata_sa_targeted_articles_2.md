@@ -130,15 +130,16 @@ The research, regulatory documents and clinical guidelines behind the claims in 
 
 ---
 
-# Article 37: Does Medical Aid Cover Mounjaro or Ozempic?
+# Article 37: Does Medical Aid Cover Ozempic, Mounjaro or Wegovy?
 
-**Meta description:** Why most South African medical schemes do not cover Ozempic or Mounjaro for weight loss, what the PMB rules actually say, and the questions to ask your scheme.
+**Meta description:** Most SA medical schemes won’t fund Ozempic, Mounjaro or Wegovy for weight loss, but type 2 diabetes changes that. The exceptions, and what to ask your scheme.
 
 **Slug:** /learn/medical-aid-weight-loss-injections-south-africa
 **Category:** Weight Loss
 **Read time:** 8 min
 **Published:** 2026-09-17
-**Keywords:** medical aid Ozempic South Africa, does medical aid cover weight loss injections, Mounjaro medical aid cover SA, PMB obesity South Africa, GLP-1 medical aid
+**Updated:** 2026-12-01
+**Keywords:** medical aid Ozempic South Africa, does medical aid cover Wegovy, does medical aid cover weight loss injections, Mounjaro medical aid cover SA, PMB obesity South Africa, GLP-1 medical aid
 
 ---
 
@@ -173,7 +174,7 @@ This produces a situation that strikes many people as arbitrary but is entirely 
 
 Discovery Health, the largest administrator in the country, covers GLP-1 agonists from the Chronic Illness Benefit for members registered for type 2 diabetes who meet its clinical criteria, and does not cover them for weight management in members without diabetes. Other large schemes have taken materially the same position. As of mid-2026 there was public discussion about widening access, and an acknowledgement that the health economics argument for doing so is strong, but no announced change to the eligibility criteria on the largest schemes.
 
-A second point catches people out: **Ozempic is not registered in South Africa for weight loss at all.** It is registered for type 2 diabetes. Prescribing it for weight management is off-label, and schemes generally do not fund off-label use. Mounjaro's position changed in October 2025 when SAHPRA approved a chronic weight management indication for it, which removes the off-label problem for that product but does not make obesity a PMB condition or create a funding obligation.
+A second point catches people out: **Ozempic is not registered in South Africa for weight loss at all.** It is registered for type 2 diabetes. Prescribing it for weight management is off-label, and schemes generally do not fund off-label use. Mounjaro's position changed in October 2025 when SAHPRA approved a chronic weight management indication for it, which removes the off-label problem for that product but does not make obesity a PMB condition or create a funding obligation. The same applies to Wegovy, the semaglutide brand registered for weight management, which launched in South Africa in August 2025: it is on-label for weight loss, and still not something a scheme has to fund.
 
 ---
 

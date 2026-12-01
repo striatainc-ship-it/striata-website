@@ -216,19 +216,19 @@ The research, regulatory documents and clinical guidelines behind the claims in 
 - South African Health Products Regulatory Authority. [Medicines and Related Substances Act, 1965 (Act 101 of 1965), as amended](https://www.sahpra.org.za/document/medicines-and-related-substances-act-1965-act-no-101-of-1965-as-amended/). SAHPRA.
 - World Anti-Doping Agency. [The Prohibited List, which covers BPC-157 under S0 and thymosin beta-4 and its derivatives under S2](https://www.wada-ama.org/en/prohibited-list). WADA.
 
-# Article 33: Semaglutide in South Africa: 2026 Guide
+# Article 33: Ozempic & Wegovy in South Africa: Price & Access
 
-**Meta description:** Semaglutide (Ozempic, Wegovy) in South Africa in 2026: how it works, what the STEP trials showed, cost, access and research-grade options.
+**Meta description:** What Ozempic and Wegovy cost in South Africa in 2026, the new generic and lower-priced options, medical aid cover, and what the STEP trials showed.
 
 **Slug:** /learn/semaglutide-south-africa
 **Category:** Weight Loss
 **Read time:** 9 min
-**Updated:** 2026-09-23
-**Keywords:** semaglutide South Africa, Ozempic South Africa, buy semaglutide SA, Wegovy South Africa, GLP-1 weight loss South Africa
+**Updated:** 2026-12-01
+**Keywords:** Ozempic price South Africa, Wegovy price South Africa, semaglutide South Africa, Ozempic South Africa, buy semaglutide SA, Wegovy South Africa, GLP-1 weight loss South Africa
 
 ---
 
-## Semaglutide in South Africa: 2026 Guide
+## Ozempic & Wegovy in South Africa: 2026 Guide
 
 You have almost certainly heard about Ozempic. Possibly Wegovy. You may have seen people talking about dramatic weight loss results, or heard debate about whether it is safe, whether it works long-term, or whether it is "cheating." South African interest in semaglutide has exploded over the past two years, and the questions coming through on WhatsApp and search engines reflect a population that is genuinely trying to understand this compound — not just chase a trend.
 
@@ -276,11 +276,11 @@ Weight regain is expected. This is one of the most important things to understan
 
 ---
 
-### The Cost Reality in South Africa
+### Ozempic and Wegovy Prices in South Africa
 
-Cost is a genuine barrier for many South Africans, although prices have fallen. In March 2026 Novo Nordisk cut the price of Wegovy for the second time, taking the lowest dose to about R1 873 and the highest to about R3 746. In mid-2026 an Ozempic pen was priced at about R1 438 (1.5 ml) or R2 876 (3 ml), with Extensior about 15% cheaper. Medical aid coverage varies significantly — some schemes cover it for diabetes management, very few cover it for obesity specifically.
+Cost is a genuine barrier for many South Africans, although prices have fallen. In March 2026 Novo Nordisk cut the price of Wegovy for the second time, taking the lowest dose to about R1 873 and the highest to about R3 746. In mid-2026 an Ozempic pen was priced at about R1 438 (1.5 ml) or R2 876 (3 ml), with Extensior about 15% cheaper. Medical aid coverage varies significantly — some schemes cover it for diabetes management, very few cover it for obesity specifically. Our article on [whether medical aid covers Ozempic, Mounjaro or Wegovy](/learn/medical-aid-weight-loss-injections-south-africa) explains why, and where the exceptions are.
 
-This cost gap is part of why research-grade semaglutide has found an audience in South Africa. For those who understand the distinction between pharmaceutical and research-grade product and are making an informed, adult decision, it represents a more accessible option.
+This cost gap is part of why [research-grade semaglutide](/catalogue/semaglutide) has found an audience in South Africa. For those who understand the distinction between pharmaceutical and research-grade product and are making an informed, adult decision, it represents a more accessible option.
 
 If cost is a concern and you are exploring options, speaking to a pharmacist or GP about what your medical aid covers, and about the lower-priced registered options now on the market, is worth doing. Compounded semaglutide is not one of them: SAHPRA has warned that compounding GLP-1 medicines poses a public health risk, and in May 2026 it seized a large compounder's semaglutide and tirzepatide products and ordered a full recall.
 

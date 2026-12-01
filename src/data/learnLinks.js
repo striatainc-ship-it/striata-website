@@ -8,7 +8,7 @@ export const SA_ESSENTIALS = [
   { slug: 'peptides-south-africa-legal-status', label: 'Are peptides legal in South Africa?' },
   { slug: 'where-to-buy-peptides-south-africa', label: 'Where to buy peptides in SA safely' },
   { slug: 'bpc-157-south-africa', label: 'BPC-157 in South Africa' },
-  { slug: 'semaglutide-south-africa', label: 'Semaglutide in South Africa' },
+  { slug: 'semaglutide-south-africa', label: 'Ozempic & Wegovy in South Africa' },
   { slug: 'peptides-for-south-african-athletes', label: 'Peptides for SA athletes' },
 ]
 

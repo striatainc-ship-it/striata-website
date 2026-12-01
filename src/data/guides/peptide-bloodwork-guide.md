@@ -1,7 +1,8 @@
 ---
-title: "Peptide Bloodwork: Which Blood Tests to Get"
+title: "What Blood Tests Do You Need on Peptides?"
 slug: "peptide-bloodwork-guide"
-meta_description: "Which blood tests to run before, during and after a peptide protocol, reference ranges for South African labs, schedules and warning signs."
+meta_description: "Blood tests to ask for on retatrutide, tirzepatide, semaglutide, BPC-157, TB-500 or GHK-Cu, how to combine panels, and whether reta shows up in tests."
+updated: "2026-12-01"
 category: "Peptide Guides"
 read_time: "14 min read"
 ---
@@ -449,6 +450,14 @@ Do not wait for your scheduled panel if any of the following occur.
 
 ## Frequently asked questions
 
+### I'm using more than one peptide. Which bloods do I need?
+
+Use the panel for each class you are using, and request each marker once: the panels overlap heavily. A common example is retatrutide alongside BPC-157, TB-500 and GHK-Cu. Every marker on the tissue repair baseline is already on the retatrutide baseline, so one retatrutide baseline panel covers both. The only addition is the repair panel's hs-CRP check at six to eight weeks, which the retatrutide schedule does not include.
+
+### Does retatrutide show up in blood work or a drug test?
+
+Routine bloodwork measures markers such as glucose, liver enzymes and lipids. It does not look for retatrutide itself, so a standard panel will not report it. Specialised anti-doping methods can detect it, though: a 2026 study found intact retatrutide in plasma for about 56 days after the first injection, but not in urine. For tested athletes, retatrutide falls under WADA's S0 category for drugs still in clinical development; our article on [peptides and anti-doping in South Africa](/learn/peptides-anti-doping-south-africa) covers the rules.
+
 ### Do I really need bloodwork before starting peptides?
 
 Baseline bloodwork is what makes every subsequent test interpretable. Without it, a lipase reading of 55 U/L at week eight is meaningless — you have no idea whether that's your normal or a doubling. Baseline is the reference point that turns later numbers into information.
@@ -497,6 +506,7 @@ The research, regulatory documents and clinical guidelines behind the claims in 
 - National Institute for Health and Care Excellence. [Nutrition support for adults (CG32), including the criteria for refeeding risk](https://www.nice.org.uk/guidance/cg32/chapter/1-guidance). NICE.
 - Nass R, Pezzoli SS, et al. [Effects of an oral ghrelin mimetic on body composition and clinical outcomes in healthy older adults: a randomized trial](https://pubmed.ncbi.nlm.nih.gov/18981485/). Annals of Internal Medicine, 2008.
 - Wilding JPH, Batterham RL, et al. [Once-weekly semaglutide in adults with overweight or obesity (STEP 1)](https://pubmed.ncbi.nlm.nih.gov/33567185/). New England Journal of Medicine, 2021.
+- Carneiro GRA, da Costa Nunes IK, et al. [Detection and excretion profile of retatrutide in human plasma and urine by LC-HRMS: implications for antidoping analysis](https://pubmed.ncbi.nlm.nih.gov/42745421/). Rapid Communications in Mass Spectrometry, 2026.
 
 
 *This document is produced by Striata Research Peptides for educational and client monitoring purposes only. It does not constitute medical advice. All protocols must be supervised by a licensed healthcare practitioner. Striata accepts no liability for actions taken based solely on the content of this guide.*
