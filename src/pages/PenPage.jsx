@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { products, productPath, vialImage, vialSrc, vialStill } from '../data/products'
-import { pens } from '../data/pensData'
+import { pens, PEN_ML } from '../data/pensData'
 import { PEN_PAGES, penPageBySlug, penPagePath } from '../data/penPages'
 import { guideFor } from '../data/productGuides'
 import { blogPosts } from '../data/blogPosts'
@@ -131,6 +131,12 @@ export default function PenPage() {
                 )
               })}
             </div>
+            <p className="text-white/50 text-sm mb-5">
+              Pre-mixed in {PEN_ML} mL of bacteriostatic water:{' '}
+              {tier?.concentration
+                ? `${tier.concentration.long}.`
+                : `${pen.prices.map((t) => `${t.dose} is ${t.concentration?.short}`).join(', ')}.`}
+            </p>
             <AddToOrder
               product={pen}
               tier={tier}
@@ -179,7 +185,9 @@ export default function PenPage() {
               return (
                 <div key={t.dose} className="grid grid-cols-3 px-5 py-3.5 border-t border-white/5 text-white/75">
                   <span className="font-semibold text-white">{t.dose}</span>
-                  <span>{rand(t.price)} · pre-filled</span>
+                  <span>
+                    {rand(t.price)} · pre-filled{t.concentration ? `, ${t.concentration.short}` : ''}
+                  </span>
                   <span>
                     {match ? `${rand(match.price)} · powder${match.inStock ? '' : ' (on request)'}` : 'not in this size'}
                   </span>

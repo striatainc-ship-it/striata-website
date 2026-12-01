@@ -29,7 +29,6 @@ const PENS = [
   { productId: 19, prices: [{ dose: '10mg', price: 850 }] },        // KPV
   { productId: 85, prices: [{ dose: '10mg', price: 1000 }] },       // Adamax
   { productId: 68, prices: [{ dose: '500mg', price: 750 }] },       // NAD+
-  { productId: 28, prices: [{ dose: '600mg', price: 650 }] },       // Glutathione
   { productId: 42, prices: [{ dose: '10mg', price: 900 }] },        // 5-Amino-1MQ
   { productId: 90, prices: [{ dose: '5mg', price: 750 }] },         // SLU-PP-332
   { productId: 43, prices: [{ dose: '5mg', price: 1000 }] },        // AOD-9604
@@ -65,6 +64,18 @@ const PEN_PHOTOS = {
   19: 'KPV 10mg Complete',
   85: 'Adamax 10mg Complete',
   68: 'NAD+ 500mg Complete',
+  // Added 2026-12-01
+  9: 'Striata_GHRP-6_10mg_Pen',
+  49: 'Striata_Cagrilintide_5mg_Pen',
+  40: 'Striata_Oxytocin-Acetate_5mg_Pen',
+  42: 'Striata_5-Amino-1MQ_10mg_Pen',
+  90: 'Striata_SLU-PP-332_5mg_Pen',
+  43: 'Striata_AOD-9604_5mg_Pen',
+  35: 'Striata_Melanotan-II_10mg_Pen',
+  73: 'Striata_VIP_5mg_Pen',
+  71: 'Striata_Thymosin-Alpha_10mg_Pen',
+  64: 'Striata_Pinealon_10mg_Pen',
+  41: 'Striata_Kisspeptin_10mg_Pen',
 }
 
 /**
@@ -75,6 +86,49 @@ const PEN_PHOTOS = {
  * adding its real shot to PEN_PHOTOS.
  */
 const PEN_PLACEHOLDER = 'Pen Placeholder'
+
+/**
+ * Every pen is pre-mixed in this volume of bacteriostatic water. Source: the
+ * STRIATA pen care guides (Guides/Pens/*.pdf), all 35 of which say 3 mL as of
+ * 2026-12-01. Every concentration on the site is derived from this one line,
+ * so if the pen volume changes, change it here.
+ */
+export const PEN_ML = 3
+
+// The single-figure blends list a total, so their recipe lives here.
+const PEN_BLENDS = {
+  15: [['GHK-Cu', 50], ['BPC-157', 10], ['TB-500', 10]], // GLOW 70mg
+  89: [['GHK-Cu', 50], ['BPC-157', 10], ['TB-500', 10], ['KPV', 10]], // KLOW 80mg
+}
+
+const mgPerMl = (mg) => {
+  const c = mg / PEN_ML
+  return `${c >= 10 ? +c.toFixed(1) : +c.toFixed(2)} mg/mL`
+}
+
+/**
+ * Concentration of one pen size, as { short, long }: `short` fits on a card
+ * tile, `long` spells out a blend. Wording follows the care guides: "each"
+ * for equal two-peptide pens, "total" plus the GHK-Cu share for GLOW and KLOW.
+ */
+export function penConcentration(productId, dose) {
+  const parts = dose.split('+').map((d) => parseFloat(d))
+  if (parts.some((n) => !Number.isFinite(n)) || !/^[\d.]+mg(\+[\d.]+mg)*$/.test(dose)) return null
+  const blend = PEN_BLENDS[productId]
+  if (blend) {
+    const total = blend.reduce((n, [, mg]) => n + mg, 0)
+    if (total !== parts[0]) throw new Error(`pensData: blend ${productId} adds to ${total}mg, priced as ${dose}`)
+    const short = `${mgPerMl(total)} total`
+    return { short, long: `${short} (${blend.map(([name, mg]) => `${name} ${mgPerMl(mg)}`).join(', ')})` }
+  }
+  if (parts.length > 1) {
+    if (new Set(parts).size !== 1) return null
+    const short = `${mgPerMl(parts[0])} each`
+    return { short, long: `${short} peptide` }
+  }
+  const short = mgPerMl(parts[0])
+  return { short, long: short }
+}
 
 const byId = new Map(products.map((p) => [p.id, p]))
 
@@ -97,7 +151,7 @@ export const pens = PENS.map(({ productId, prices }) => {
     photoShape: 'wide',
     photoPlaceholder: !PEN_PHOTOS[productId],
     imageName: PEN_PHOTOS[productId] ? `${base.slug}-pen` : 'pen-placeholder',
-    prices: prices.map((tier) => ({ ...tier, inStock: true })),
+    prices: prices.map((tier) => ({ ...tier, inStock: true, concentration: penConcentration(productId, tier.dose) })),
     // A pen with its own page links there (productPath prefers `page`);
     // the rest link to the compound's vial page.
     ...(penPageFor(productId) ? { page: penPagePath(penPageFor(productId)) } : {}),

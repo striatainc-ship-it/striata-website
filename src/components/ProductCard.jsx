@@ -218,9 +218,14 @@ function ProductCard({ product, format: formatProp = 'Vial' }) {
             <div className="flex items-center justify-between bg-[#2FBCAB]/8 border border-[#2FBCAB]/20 rounded-xl px-3 py-2.5">
               <span className="inline-flex items-center gap-1.5 text-white/70 text-xs tabular-nums">
                 <StockDot tier={product.prices[0]} />
-                {product.prices[0].dose}
+                <span className="flex flex-col items-start leading-tight">
+                  {product.prices[0].dose}
+                  {product.prices[0].concentration && (
+                    <span className="text-white/35 text-[10px] whitespace-nowrap">{product.prices[0].concentration.short}</span>
+                  )}
+                </span>
               </span>
-              <span className="text-white text-sm font-bold">
+              <span className="text-white text-sm font-bold whitespace-nowrap">
                 {fmtFull(product.prices[0].price)}
               </span>
             </div>
@@ -258,9 +263,14 @@ function ProductCard({ product, format: formatProp = 'Vial' }) {
                       >
                         <span className="inline-flex items-center gap-1.5 tabular-nums">
                           <StockDot tier={tier} />
-                          {tier.dose}
+                          <span className="flex flex-col items-start leading-tight">
+                            {tier.dose}
+                            {tier.concentration && (
+                              <span className="text-white/35 text-[10px] whitespace-nowrap">{tier.concentration.short}</span>
+                            )}
+                          </span>
                         </span>
-                        <span className={`font-bold tabular-nums ${isSelected ? 'text-[#2FBCAB]' : ''}`}>
+                        <span className={`font-bold tabular-nums whitespace-nowrap ${isSelected ? 'text-[#2FBCAB]' : ''}`}>
                           {fmtFull(tier.price)}
                         </span>
                       </button>
@@ -296,9 +306,14 @@ function ProductCard({ product, format: formatProp = 'Vial' }) {
                       >
                         <span className="inline-flex items-center gap-1.5 tabular-nums">
                           <StockDot tier={tier} />
-                          {tier.dose}
+                          <span className="flex flex-col items-start leading-tight">
+                            {tier.dose}
+                            {tier.concentration && (
+                              <span className="text-white/35 text-[10px] whitespace-nowrap">{tier.concentration.short}</span>
+                            )}
+                          </span>
                         </span>
-                        <span className={`font-bold tabular-nums ${isSelected ? 'text-[#2FBCAB]' : ''}`}>
+                        <span className={`font-bold tabular-nums whitespace-nowrap ${isSelected ? 'text-[#2FBCAB]' : ''}`}>
                           {fmtFull(tier.price)}
                         </span>
                       </button>

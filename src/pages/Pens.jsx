@@ -2,7 +2,7 @@ import { useState, useEffect, useRef, useMemo } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { categories, whatsappLink, vialImage, vialStill } from '../data/products'
-import { pens, penCount } from '../data/pensData'
+import { pens, penCount, PEN_ML } from '../data/pensData'
 import ProductCard from '../components/ProductCard'
 import JsonLd from '../components/JsonLd'
 import { offerTerms } from '../data/site'
@@ -57,7 +57,8 @@ const PEN_GUIDE = [
       <>
         A pre-filled pen holds the peptide already in solution, in a sealed cartridge inside the pen body. With a vial
         you start from lyophilised powder, add bacteriostatic water and draw each amount with an insulin syringe; a pen
-        skips both steps. Every pen on this page is pre-filled and ships ready to use.
+        skips both steps. Every pen on this page is pre-filled and ships ready to use, mixed in {PEN_ML} mL of
+        bacteriostatic water; each size shows the concentration that gives.
       </>
     ),
   },
