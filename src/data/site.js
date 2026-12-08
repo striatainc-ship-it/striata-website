@@ -64,15 +64,16 @@ export function formatDate(iso) {
   })
 }
 
-// Dispatch days from the order-processing SOP (2026-10-26): vials and serums
-// ship Monday to Friday, pens and nasal sprays Monday to Thursday.
+// Dispatch days from the shipping notice (2026-12-08): Eco ships Monday to
+// Friday, Express (all pens and nasal sprays, or vials by choice) Monday to
+// Thursday.
 const WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday']
 const MON_FRI = WEEKDAYS
 const MON_THU = WEEKDAYS.slice(0, 4)
 
 // Transit in business days after dispatch, as the Legal page states it:
-// standard 2-3, express and cold-chain 1-3.
-const TRANSIT = { standard: [2, 3], express: [1, 3] }
+// Eco 3-5, Express 1-3.
+const TRANSIT = { standard: [3, 5], express: [1, 3] }
 
 const days = ([min, max]) => ({ '@type': 'QuantitativeValue', minValue: min, maxValue: max, unitCode: 'DAY' })
 
@@ -94,19 +95,17 @@ const shippingTo = (price, transit, shipDays) => ({
 
 /**
  * Delivery and returns on every Offer, as the Legal page states them: flat
- * standard or express delivery nationwide (cold-chain for pens), and no
- * returns once an order is dispatched (sections 4.1–4.3 and 5.1). Rates come
- * from the order slip's table so the two cannot drift apart. `spray` uses the
- * pens' Monday-to-Thursday dispatch days but the normal delivery options.
+ * Eco or Express delivery nationwide (Express only for pens and nasal
+ * sprays), and no returns once an order is dispatched (sections 4.1–4.3 and
+ * 5.1). Rates come from the order slip's table so the two cannot drift apart.
  */
 export function offerTerms({ pen = false, spray = false } = {}) {
-  const shipDays = pen || spray ? MON_THU : MON_FRI
   return {
-    shippingDetails: pen
-      ? [shippingTo(COLD_CHAIN.price, TRANSIT.express, shipDays)]
+    shippingDetails: pen || spray
+      ? [shippingTo(COLD_CHAIN.price, TRANSIT.express, MON_THU)]
       : [
-          shippingTo(DELIVERY_OPTIONS.standard.price, TRANSIT.standard, shipDays),
-          shippingTo(DELIVERY_OPTIONS.express.price, TRANSIT.express, shipDays),
+          shippingTo(DELIVERY_OPTIONS.standard.price, TRANSIT.standard, MON_FRI),
+          shippingTo(DELIVERY_OPTIONS.express.price, TRANSIT.express, MON_THU),
         ],
     hasMerchantReturnPolicy: {
       '@type': 'MerchantReturnPolicy',

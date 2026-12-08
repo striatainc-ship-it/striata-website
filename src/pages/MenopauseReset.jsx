@@ -474,7 +474,7 @@ export default function MenopauseReset() {
       <section id="pricing" className="py-24 px-6 scroll-mt-24">
         <div className="max-w-7xl mx-auto">
           <SectionHeading eyebrow="Pricing" title={<>Two Ways to <span className="text-[#2FBCAB]">Pay</span></>}>
-            Delivery at our standard (R150) or express (R220) rate. Lead time 3–5 business days.
+            Delivery at our Eco (R150) or Express (R220) rate. Lead time 3–5 business days.
           </SectionHeading>
 
           <Reveal stagger className="grid md:grid-cols-2 gap-5 max-w-4xl">
@@ -485,7 +485,7 @@ export default function MenopauseReset() {
               <p className="text-white/50 text-sm mb-6">once-off</p>
               <ul className="space-y-2 text-sm text-white/70 mb-8">
                 <li className="flex gap-2"><span className="text-[#2FBCAB]">{CHECK}</span>The full kit arrives at the start</li>
-                <li className="flex gap-2"><span className="text-[#2FBCAB]">{CHECK}</span>Standard or express delivery</li>
+                <li className="flex gap-2"><span className="text-[#2FBCAB]">{CHECK}</span>Eco or Express delivery</li>
               </ul>
               <AddToOrder
                 product={RESET}
@@ -504,7 +504,7 @@ export default function MenopauseReset() {
               <ul className="space-y-2 text-sm text-white/70 mb-8">
                 <li className="flex gap-2"><span className="text-[#2FBCAB]">{CHECK}</span>Month 1 dispatched on order</li>
                 <li className="flex gap-2"><span className="text-[#2FBCAB]">{CHECK}</span>Month 2 at Week 4, Month 3 at Week 8</li>
-                <li className="flex gap-2"><span className="text-[#2FBCAB]">{CHECK}</span>Standard or express delivery on each shipment</li>
+                <li className="flex gap-2"><span className="text-[#2FBCAB]">{CHECK}</span>Eco or Express delivery on each shipment</li>
               </ul>
               <AddToOrder
                 product={RESET}

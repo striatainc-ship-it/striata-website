@@ -185,7 +185,7 @@ function Line({ line }) {
 
 /**
  * How the parcel ships. A choice between standard and express, unless the
- * slip settles it: pens force cold-chain express.
+ * slip settles it: pens and nasal sprays force Express (packed cold).
  */
 function Delivery({ slip }) {
   const delivery = deliveryFor(slip)
@@ -219,8 +219,8 @@ function Delivery({ slip }) {
                 active ? 'border-[#141C3A] bg-[#141C3A] text-white' : 'border-[#141C3A]/15 hover:border-[#141C3A]/40'
               }`}
             >
-              <span className="block text-sm font-bold" style={H}>{option.id === 'standard' ? 'Standard' : 'Express'}</span>
-              <span className={`block text-xs tabular-nums ${active ? 'text-white/70' : 'text-[#141C3A]/55'}`}>{rand(option.price)}</span>
+              <span className="block text-sm font-bold" style={H}>{option.short} <span className="font-semibold tabular-nums">{rand(option.price)}</span></span>
+              <span className={`block text-xs ${active ? 'text-white/70' : 'text-[#141C3A]/55'}`}>{option.transit}</span>
             </button>
           )
         })}

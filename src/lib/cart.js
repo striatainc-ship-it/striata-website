@@ -169,23 +169,26 @@ export const toCheck = (lines) => lines.filter((l) => !l.inStock)
 export const subtotal = (lines) => orderable(lines).reduce((sum, l) => sum + l.price * l.qty, 0)
 
 /**
- * Delivery, as the business charges it (confirmed 2026-09-18; express raised
- * to R220 on 2026-10-26): standard R150 or express R220, the customer's
- * choice; any order with a pen
- * goes cold-chain express at R220, because pens ship with ice packs and
- * insulation so the peptide doesn't degrade. One parcel, one fee. Nothing
- * ships free — the serum and the stacks follow the same rates.
+ * Delivery, as the business charges it (shipping notice of 2026-12-08):
+ *   Eco R150      vials and serums, dispatched Mon–Fri, 3–5 business days
+ *   Express R220  pens and nasal sprays, packed cold with gel packs,
+ *                 dispatched Mon–Thu, 1–3 business days
+ * Vial and serum orders may choose either (user confirmed 2026-12-08). Any
+ * order with a pen or nasal spray goes Express, and a mixed order pays one
+ * R220 fee: one parcel, one fee. Nothing ships free.
+ * The id 'standard' is kept for Eco so slips saved in browsers still load.
  */
 export const DELIVERY_OPTIONS = {
-  standard: { id: 'standard', label: 'Standard delivery', price: 150 },
-  express: { id: 'express', label: 'Express delivery', price: 220 },
+  standard: { id: 'standard', short: 'Eco', label: 'Eco delivery', price: 150, transit: '3–5 business days' },
+  express: { id: 'express', short: 'Express', label: 'Express delivery', price: 220, transit: '1–3 business days' },
 }
 export const COLD_CHAIN = {
   id: 'cold',
-  label: 'Cold-chain express',
+  label: 'Express delivery',
   price: 220,
-  note: 'Pens ship express with ice packs and insulation so the peptide doesn’t degrade.',
+  note: 'Pens and nasal sprays ship Express, packed cold with gel packs. Dispatched Monday to Thursday, 1–3 business days.',
 }
+const NEEDS_COLD = new Set(['Pen', 'Nasal Spray'])
 
 /**
  * The delivery that applies to this slip, or null when nothing on it is
@@ -195,7 +198,7 @@ export const COLD_CHAIN = {
 export function deliveryFor({ lines, delivery }) {
   const ready = orderable(lines)
   if (!ready.length) return null
-  if (ready.some((l) => l.format === 'Pen')) return { ...COLD_CHAIN, locked: true }
+  if (ready.some((l) => NEEDS_COLD.has(l.format))) return { ...COLD_CHAIN, locked: true }
   return { ...(DELIVERY_OPTIONS[delivery] ?? DELIVERY_OPTIONS.standard), locked: false }
 }
 

@@ -79,11 +79,11 @@ const faqSections = [
     questions: [
       {
         q: 'Do you ship nationwide?',
-        a: 'Yes, we deliver to all provinces across South Africa at a flat rate: R150 for standard delivery or R220 for express. Orders that include a peptide pen ship cold-chain express, also R220, with ice packs and insulation so the peptide doesn’t degrade in transit.',
+        a: 'Yes, we deliver to all provinces across South Africa at a flat rate per order. Eco delivery is R150 and is for vials and serums. Express delivery is R220 and is used for every order with a peptide pen or nasal spray, packed cold with gel packs. Vial and serum orders can choose Express too, and an order with both pays one R220 fee.',
       },
       {
         q: 'How long does delivery take?',
-        a: 'Orders ship on the next shipping day once payment reflects in our account: Monday to Friday for vials and serums, Monday to Thursday for pens and nasal sprays. From dispatch, standard delivery via Courier Guy typically takes 2 to 3 business days, and express or cold-chain delivery 1 to 3 business days.',
+        a: 'Orders are dispatched on the next shipping day after payment reflects in our account. Eco orders are dispatched Monday to Friday and arrive in 3 to 5 business days. Express orders are dispatched Monday to Thursday and arrive in 1 to 3 business days. Delivery times are counted from dispatch, and we send your tracking number on WhatsApp once your parcel is on its way.',
         links: [{ label: 'Shipping policy', to: '/legal' }],
       },
       {

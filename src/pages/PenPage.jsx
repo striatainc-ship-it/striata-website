@@ -145,7 +145,7 @@ export default function PenPage() {
               imageName={shot?.names[0] ?? null}
             />
             <p className="text-white/40 text-sm mt-4">
-              Ships {COLD_CHAIN.label.toLowerCase()} with ice packs, {rand(COLD_CHAIN.price)} per order, anywhere in South Africa.
+              Ships Express, packed cold with gel packs: {rand(COLD_CHAIN.price)} per order, 1–3 business days, anywhere in South Africa.
             </p>
           </Reveal>
 

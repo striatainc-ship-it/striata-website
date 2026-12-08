@@ -84,7 +84,7 @@ const PEN_GUIDE = [
         <Link to="/learn/peptide-injection-supplies-sharps-disposal-south-africa" className={GUIDE_LINK}>
           injection supplies and sharps disposal in South Africa
         </Link>{' '}
-        covers both. Pens travel by cold-chain express and belong in the fridge once they arrive; our guide to{' '}
+        covers both. Pens travel Express, packed cold, and belong in the fridge once they arrive; our guide to{' '}
         <Link to="/learn/storing-peptides-south-african-climate" className={GUIDE_LINK}>
           storing peptides in the South African climate
         </Link>{' '}
@@ -236,8 +236,8 @@ export default function Pens() {
           ))}
         </Reveal>
         <p className="mt-4 text-white/50 text-xs md:text-sm text-center">
-          Pens ship cold-chain express, with ice packs and insulation so the peptide doesn&rsquo;t degrade in transit:
-          a flat <span className="text-white font-semibold">R 220</span> per order, anywhere in South Africa.
+          Pens ship Express, packed cold with gel packs so the peptide doesn&rsquo;t degrade in transit:
+          a flat <span className="text-white font-semibold">R 220</span> per order, 1–3 business days, anywhere in South Africa.
         </p>
       </section>
 
