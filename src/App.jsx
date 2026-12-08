@@ -6,6 +6,7 @@ import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import OrderSlip, { SlipFab } from './components/OrderSlip'
 import AgeGate from './components/AgeGate'
+import HolidayBar from './components/HolidayBar'
 import { initGA, trackPageview } from './lib/analytics'
 import { loaders, resolved } from './routeLoaders'
 import AppRoutes from './AppRoutes'
@@ -117,6 +118,7 @@ export function Layout({ routes = <AppRoutes components={routeComponents()} /> }
       <ScrollToTop />
       <PrerenderedHeadCleanup />
       <Analytics />
+      <HolidayBar />
       <Navbar />
       <PageTransition>{routes}</PageTransition>
       <Footer />

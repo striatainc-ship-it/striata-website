@@ -22,6 +22,7 @@ import {
 } from '../lib/cart'
 import { whatsappLink, vialSrc } from '../data/products'
 import { SLIP_TARGET_ID } from './AddToOrder'
+import { HolidaySlipNote } from './HolidayBar'
 
 /*
  * The order slip. The rest of the site is navy; the slip is the one pale
@@ -358,6 +359,7 @@ export default function OrderSlip() {
               Tap send in WhatsApp and we&rsquo;ll reply with payment and delivery details, usually within the hour during
               business hours. Quote {reference} if you contact us about it.
             </p>
+            <HolidaySlipNote />
             <div className="flex flex-col gap-2">
               <button
                 type="button"
@@ -451,6 +453,7 @@ export default function OrderSlip() {
                   </div>
                 </dl>
               )}
+              <HolidaySlipNote />
               <p className="text-xs text-[#141C3A]/50 mb-4">
                 {ready.length ? 'Nothing is charged until you pay. We confirm the order on WhatsApp first.' : 'We’ll confirm availability and pricing on WhatsApp.'}
               </p>

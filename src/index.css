@@ -361,3 +361,32 @@ p { text-wrap: pretty; }
   40% { transform: scale(1.12); }
   100% { transform: scale(1); }
 }
+
+/* ── Holiday notice (Dec 2026 – Jan 2027) ─────────────────────────────────
+   index.html sets data-holiday="pre" | "closed" on <html> until 11 Jan 2027;
+   without it everything here stays hidden. --notice-h pushes the fixed navbar
+   down while the bar is in view. Delete this block after January 2027. */
+.holiday-bar,
+.holiday-note,
+.holiday-pre,
+.holiday-closed {
+  display: none;
+}
+html[data-holiday]:not([data-holiday-bar="hidden"]) {
+  --notice-h: 2.5rem;
+}
+html[data-holiday]:not([data-holiday-bar="hidden"]) .holiday-bar {
+  display: block;
+  position: relative;
+  z-index: 51;
+  height: var(--notice-h);
+  background: #0F152E;
+  border-bottom: 1px solid rgb(47 188 171 / 0.25);
+}
+html[data-holiday] .holiday-note {
+  display: block;
+}
+html[data-holiday="pre"] .holiday-pre,
+html[data-holiday="closed"] .holiday-closed {
+  display: inline;
+}

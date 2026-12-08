@@ -99,7 +99,7 @@ export default function Navbar() {
       className={`fixed z-50 transition-all duration-500 ${
         scrolled
           ? 'top-0 left-0 right-0 md:top-3 md:left-3 md:right-3 bg-[#141C3A]/96 backdrop-blur-md shadow-xl shadow-black/40 border-b md:border md:rounded-2xl border-white/10'
-          : 'top-0 left-0 right-0 bg-transparent'
+          : 'top-[var(--notice-h,0px)] left-0 right-0 bg-transparent'
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">

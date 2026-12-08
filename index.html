@@ -74,6 +74,23 @@
       "url": "https://www.striatalabs.co.za"
     }
     </script>
+    <!-- Festive-season notice (see src/components/HolidayBar.jsx). Runs before
+         first paint so the bar never flashes in or out. Times are SAST (+02:00).
+         Delete this script after January 2027. -->
+    <script>
+      (function () {
+        var now = Date.now()
+        var cutoffEnd = Date.parse('2026-12-17T00:00:00+02:00') // end of 16 Dec: last order day
+        var reopen = Date.parse('2027-01-11T00:00:00+02:00')    // back on 11 Jan: notice disappears
+        if (now >= reopen) return
+        var phase = now < cutoffEnd ? 'pre' : 'closed'
+        var root = document.documentElement
+        root.setAttribute('data-holiday', phase)
+        try {
+          if (localStorage.getItem('striata-holiday-dismissed') === phase) root.setAttribute('data-holiday-bar', 'hidden')
+        } catch (e) {}
+      })()
+    </script>
   </head>
   <body>
     <div id="root"></div>
